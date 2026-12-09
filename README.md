@@ -1,8 +1,10 @@
-# 聞韶樂懸 · 隱私政策
+﻿# 聞韶樂懸 · 隱私政策
 
 本倉庫只保存一件事：聞韶樂懸（HarmonyOS 應用）的隱私政策靜態頁。
 
-- 線上地址：<https://xiatian98.github.io/wenshao-legal/>
+- 線上地址：<https://xiatian98.github.io/wenshao-legal/> （已上線，HTTP 200）
+- 部署方式：Settings → Pages → Deploy from a branch → main / (root)，提交後自動重建 
+- 聯絡郵箱：2318482825@qq.com
 - 應用包名：`com.wenshao.music`
 - 對應應用內彈窗：`entry/src/main/ets/pages/Privacy.ets`
 
@@ -22,3 +24,4 @@
 
 本應用為完全離線的本地音樂播放器，不收集、不上傳任何個人信息，
 僅申請「後台播放」一項權限。詳見頁面正文。
+
