@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>聞韶樂懸 · 隱私政策</title>
+<meta name="description" content="聞韶樂懸（本地音樂播放器）隱私政策：不收集、不上傳任何個人信息。">
+<style>
+  :root {
+    --paper: #f6eedb;
+    --paper2: #efe3c9;
+    --ink: #2a2015;
+    --ink2: #5b4a38;
+    --ink3: #8c7a62;
+    --zhu: #a3311f;
+    --line: rgba(43, 33, 23, 0.16);
+  }
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body {
+    background: var(--paper);
+    color: var(--ink);
+    font-family: "Songti SC", "Songti TC", "Noto Serif CJK SC", "Source Han Serif SC",
+                 "STSong", "SimSun", Georgia, serif;
+    line-height: 1.95;
+    font-size: 16px;
+    padding: 56px 20px 72px;
+  }
+  .wrap { max-width: 720px; margin: 0 auto; }
+
+  header { border-bottom: 1px solid var(--line); padding-bottom: 22px; }
+  .brand {
+    font-size: 13px; letter-spacing: 6px; color: var(--ink3);
+  }
+  h1 {
+    font-size: 30px; font-weight: normal; letter-spacing: 8px;
+    margin-top: 14px; color: var(--ink);
+  }
+  .meta { margin-top: 14px; font-size: 12px; color: var(--ink3); letter-spacing: 1px; }
+
+  .lang { margin-top: 18px; font-size: 12px; letter-spacing: 1px; }
+  .lang button {
+    font: inherit; font-size: 12px; letter-spacing: 2px;
+    background: transparent; color: var(--ink2);
+    border: 1px solid var(--line); border-radius: 2px;
+    padding: 4px 12px; cursor: pointer; margin-right: 8px;
+  }
+  .lang button.on { color: #f7efdc; background: var(--zhu); border-color: var(--zhu); }
+
+  .lead {
+    margin-top: 28px; padding: 18px 20px;
+    background: var(--paper2);
+    border-left: 3px solid var(--zhu);
+    font-size: 15px; color: var(--ink2); line-height: 1.9;
+  }
+
+  section { margin-top: 38px; }
+  h2 {
+    font-size: 17px; font-weight: normal; letter-spacing: 3px;
+    padding-bottom: 8px; border-bottom: 1px solid var(--line);
+  }
+  h2 .no { color: var(--zhu); margin-right: 8px; }
+  p { margin-top: 14px; color: var(--ink2); }
+  ul { margin: 14px 0 0 20px; color: var(--ink2); }
+  li { margin-top: 6px; }
+  strong { color: var(--ink); font-weight: normal; border-bottom: 1px solid rgba(163,49,31,.35); }
+
+  .kv { margin-top: 16px; font-size: 14px; }
+  .kv div { display: flex; gap: 12px; padding: 8px 0; border-bottom: 1px dashed var(--line); }
+  .kv span:first-child { width: 88px; color: var(--ink3); flex: none; letter-spacing: 1px; }
+  .kv span:last-child { color: var(--ink2); }
+
+  footer {
+    margin-top: 52px; padding-top: 20px;
+    border-top: 1px solid var(--line);
+    font-size: 12px; color: var(--ink3); letter-spacing: 1px;
+    display: flex; justify-content: space-between; gap: 16px; flex-wrap: wrap;
+  }
+  .seal {
+    display: inline-block; background: var(--zhu); color: #f7efdc;
+    width: 34px; height: 34px; line-height: 34px; text-align: center;
+    font-size: 12px; letter-spacing: 1px; border-radius: 2px;
+  }
+
+  [hidden] { display: none !important; }
+
+  @media (max-width: 520px) {
+    body { padding: 40px 16px 56px; font-size: 15px; }
+    h1 { font-size: 24px; letter-spacing: 6px; }
+  }
+  @media print {
+    body { background: #fff; padding: 0; }
+    .lang { display: none; }
+    section { page-break-inside: avoid; }
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <header>
+    <div class="brand">聞韶樂懸</div>
+    <h1 data-hans="隐私政策" data-hant="隱私政策">隐私政策</h1>
+    <div class="meta">
+      <span data-hans="生效日期：2026 年 12 月 9 日" data-hant="生效日期：2026 年 12 月 9 日">生效日期：2026 年 12 月 9 日</span>
+      <span> · </span>
+      <span data-hans="版本 1.0" data-hant="版本 1.0">版本 1.0</span>
+      <span> · </span>
+      <span data-hans="适用于 闻韶乐悬（com.wenshao.music）" data-hant="適用於 聞韶樂懸（com.wenshao.music）">适用于 闻韶乐悬（com.wenshao.music）</span>
+    </div>
+
+    <div class="lang">
+      <button id="btn-hans" class="on" onclick="setLang('hans')">简体</button>
+      <button id="btn-hant" onclick="setLang('hant')">繁體</button>
+    </div>
+  </header>
+
+  <div class="lead" data-hans="一句话说明：本应用是一个完全离线的本地音乐播放器，不收集、不上传你的任何个人信息，全部数据只存在你自己的设备里。"
+       data-hant="一句話說明：本應用是一個完全離線的本地音樂播放器，不收集、不上傳你的任何個人信息，全部數據只存在你自己的設備裏。">
+    一句话说明：本应用是一个完全离线的本地音乐播放器，不收集、不上传你的任何个人信息，全部数据只存在你自己的设备里。
+  </div>
+
+  <section>
+    <h2><span class="no">一</span><span data-hans="引言" data-hant="引言">引言</span></h2>
+    <p data-hans="闻韶乐悬（以下简称「本应用」）是一款可在无网络环境下使用的本地音乐播放器。本政策说明本应用如何处理你的信息，以及你对此拥有哪些选择。"
+       data-hant="聞韶樂懸（以下簡稱「本應用」）是一款可在無網絡環境下使用的本地音樂播放器。本政策說明本應用如何處理你的信息，以及你對此擁有哪些選擇。">
+      闻韶乐悬（以下简称「本应用」）是一款可在无网络环境下使用的本地音乐播放器。本政策说明本应用如何处理你的信息，以及你对此拥有哪些选择。
+    </p>
+    <p data-hans="使用本应用即表示你已阅读并同意本政策。若你不同意，请停止使用并卸载本应用。"
+       data-hant="使用本應用即表示你已閱讀並同意本政策。若你不同意，請停止使用並卸載本應用。">
+      使用本应用即表示你已阅读并同意本政策。若你不同意，请停止使用并卸载本应用。
+    </p>
+  </section>
+
+  <section>
+    <h2><span class="no">二</span><span data-hans="我们收集什么" data-hant="我們收集什麼">我们收集什么</span></h2>
+    <p><strong data-hans="什么都不收集。" data-hant="什麼都不收集。">什么都不收集。</strong></p>
+    <p data-hans="本应用不收集、不存储、不上传任何个人身份信息，包括但不限于：姓名、手机号码、通讯录、地理位置、设备标识符（IMEI / OAID / IDFA）、剪贴板内容、相册、麦克风与摄像头内容、应用使用统计。"
+       data-hant="本應用不收集、不存儲、不上傳任何個人身份信息，包括但不限於：姓名、手機號碼、通訊錄、地理位置、設備標識符（IMEI / OAID / IDFA）、剪貼板內容、相冊、麥克風與攝像頭內容、應用使用統計。">
+      本应用不收集、不存储、不上传任何个人身份信息，包括但不限于：姓名、手机号码、通讯录、地理位置、设备标识符（IMEI / OAID / IDFA）、剪贴板内容、相册、麦克风与摄像头内容、应用使用统计。
+    </p>
+    <p data-hans="本应用不接入任何广告、统计、推送或第三方 SDK，不会将你的信息提供给任何第三方，也不会用于任何形式的用户画像或定向推荐。"
+       data-hant="本應用不接入任何廣告、統計、推送或第三方 SDK，不會將你的信息提供給任何第三方，也不會用於任何形式的用戶畫像或定向推薦。">
+      本应用不接入任何广告、统计、推送或第三方 SDK，不会将你的信息提供给任何第三方，也不会用于任何形式的用户画像或定向推荐。
+    </p>
+  </section>
+
+  <section>
+    <h2><span class="no">三</span><span data-hans="本机保存的数据" data-hant="本機保存的數據">本机保存的数据</span></h2>
+    <p data-hans="以下数据仅保存在你的设备上，位于本应用的应用沙箱内，不会离开设备："
+       data-hant="以下數據僅保存在你的設備上，位於本應用的應用沙箱內，不會離開設備：">
+      以下数据仅保存在你的设备上，位于本应用的应用沙箱内，不会离开设备：
+    </p>
+    <ul>
+      <li data-hans="你导入的音乐文件清单与路径" data-hant="你導入的音樂文件清單與路徑">你导入的音乐文件清单与路径</li>
+      <li data-hans="曲名、歌手、时长等标签信息" data-hant="曲名、歌手、時長等標籤信息">曲名、歌手、时长等标签信息</li>
+      <li data-hans="你为每首曲目指定的五音标记（宫、商、角、徵、羽）" data-hant="你為每首曲目指定的五音標記（宮、商、角、徵、羽）">你为每首曲目指定的五音标记（宫、商、角、徵、羽）</li>
+      <li data-hans="收藏、播放位置、播放模式、排序方式与字号等偏好设置" data-hant="收藏、播放位置、播放模式、排序方式與字號等偏好設置">收藏、播放位置、播放模式、排序方式与字号等偏好设置</li>
+    </ul>
+    <p data-hans="上述数据不会上传至任何服务器，也不存在云端备份。卸载本应用即全部删除，且无法恢复。"
+       data-hant="上述數據不會上傳至任何服務器，也不存在雲端備份。卸載本應用即全部刪除，且無法恢復。">
+      上述数据不会上传至任何服务器，也不存在云端备份。卸载本应用即全部删除，且无法恢复。
+    </p>
+  </section>
+
+  <section>
+    <h2><span class="no">四</span><span data-hans="权限说明" data-hant="權限說明">权限说明</span></h2>
+    <p data-hans="本应用仅申请一项系统权限，用途如下："
+       data-hant="本應用僅申請一項系統權限，用途如下：">
+      本应用仅申请一项系统权限，用途如下：
+    </p>
+    <div class="kv">
+      <div>
+        <span data-hans="后台播放" data-hant="後台播放">后台播放</span>
+        <span data-hans="KEEP_BACKGROUND_RUNNING。用于你切换到其他应用或锁屏后，音乐继续播放。不涉及任何信息读取。"
+              data-hant="KEEP_BACKGROUND_RUNNING。用於你切換到其他應用或鎖屏後，音樂繼續播放。不涉及任何信息讀取。">
+          KEEP_BACKGROUND_RUNNING。用于你切换到其他应用或锁屏后，音乐继续播放。不涉及任何信息读取。
+        </span>
+      </div>
+    </div>
+    <p data-hans="导入音乐时使用的是系统文件选择器：由你逐次挑选文件并授权，本应用只获得你所选文件本身的读取权限，无法访问整个存储空间。"
+       data-hant="導入音樂時使用的是系統文件選擇器：由你逐次挑選文件並授權，本應用只獲得你所選文件本身的讀取權限，無法訪問整個存儲空間。">
+      导入音乐时使用的是系统文件选择器：由你逐次挑选文件并授权，本应用只获得你所选文件本身的读取权限，无法访问整个存储空间。
+    </p>
+  </section>
+
+  <section>
+    <h2><span class="no">五</span><span data-hans="网络与联网" data-hant="網絡與聯網">网络与联网</span></h2>
+    <p data-hans="本应用不发起任何网络请求，没有联网功能。你可以在飞行模式下正常使用全部功能，包括导入、播放、五音编目与收藏。"
+       data-hant="本應用不發起任何網絡請求，沒有聯網功能。你可以在飛行模式下正常使用全部功能，包括導入、播放、五音編目與收藏。">
+      本应用不发起任何网络请求，没有联网功能。你可以在飞行模式下正常使用全部功能，包括导入、播放、五音编目与收藏。
+    </p>
+  </section>
+
+  <section>
+    <h2><span class="no">六</span><span data-hans="未成年人" data-hant="未成年人">未成年人</span></h2>
+    <p data-hans="本应用不含社交、付费、内容推荐与用户生成内容功能，不面向未成年人收集任何信息。若你为未成年人，请在监护人指导下使用。"
+       data-hant="本應用不含社交、付費、內容推薦與用戶生成內容功能，不面向未成年人收集任何信息。若你為未成年人，請在監護人指導下使用。">
+      本应用不含社交、付费、内容推荐与用户生成内容功能，不面向未成年人收集任何信息。若你为未成年人，请在监护人指导下使用。
+    </p>
+  </section>
+
+  <section>
+    <h2><span class="no">七</span><span data-hans="政策变更" data-hant="政策變更">政策变更</span></h2>
+    <p data-hans="如本政策发生变更，将在新版本首次启动时重新征得你的同意。你可以在本页面查看最新版本。"
+       data-hant="如本政策發生變更，將在新版本首次啟動時重新徵得你的同意。你可以在本頁面查看最新版本。">
+      如本政策发生变更，将在新版本首次启动时重新征得你的同意。你可以在本页面查看最新版本。
+    </p>
+  </section>
+
+  <section>
+    <h2><span class="no">八</span><span data-hans="联系方式" data-hant="聯絡方式">联系方式</span></h2>
+    <p data-hans="如对本政策有任何疑问、意见或投诉，可通过以下方式联系开发者："
+       data-hant="如對本政策有任何疑問、意見或投訴，可通過以下方式聯繫開發者：">
+      如对本政策有任何疑问、意见或投诉，可通过以下方式联系开发者：
+    </p>
+    <div class="kv">
+      <div>
+        <span data-hans="邮箱" data-hant="郵箱">邮箱</span>
+        <span><a href="mailto:2318482825@qq.com" style="color:var(--zhu);text-decoration:none;">2318482825@qq.com</a></span>
+      </div>
+      <div>
+        <span data-hans="开发者" data-hant="開發者">开发者</span>
+        <span data-hans="闻韶乐悬 独立开发者" data-hant="聞韶樂懸 獨立開發者">闻韶乐悬 独立开发者</span>
+      </div>
+    </div>
+    <p data-hans="我们会在收到你的请求后 15 个工作日内答复。"
+       data-hant="我們會在收到你的請求後 15 個工作日內答覆。">
+      我们会在收到你的请求后 15 个工作日内答复。
+    </p>
+  </section>
+
+  <footer>
+    <span class="seal" data-hans="闻韶" data-hant="聞韶">闻韶</span>
+    <span data-hans="闻韶乐悬 · 一曲一钟 · 本页可自由转载与引用" data-hant="聞韶樂懸 · 一曲一鐘 · 本頁可自由轉載與引用">闻韶乐悬 · 一曲一钟 · 本页可自由转载与引用</span>
+  </footer>
+
+</div>
+
+<script>
+  function setLang(mode) {
+    var hans = mode === 'hans';
+    document.documentElement.lang = hans ? 'zh-Hans' : 'zh-Hant';
+    var nodes = document.querySelectorAll('[data-hans][data-hant]');
+    for (var i = 0; i < nodes.length; i++) {
+      var el = nodes[i];
+      el.textContent = el.getAttribute(hans ? 'data-hans' : 'data-hant');
+    }
+    document.getElementById('btn-hans').className = hans ? 'on' : '';
+    document.getElementById('btn-hant').className = hans ? '' : 'on';
+  }
+</script>
+</body>
+</html>
